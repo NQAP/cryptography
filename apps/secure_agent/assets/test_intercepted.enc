@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "enc_key": "1NMecsAVQQpaC6oR8VyYuaa+bQSdVXwI8XjKn5yw64/guPGmIewWfPo+EjSB6uHmCqiHYOGZmj83/bh5jf6d2h4UYjvfImrstQwN8Fq6bucTaQxzTP460XYLncoPtRAyyK+ZXWS6etNaQhoRrG30C2tcqVFvk9fQZIEHPZ1myLBaPzfggKkdFdsXY5nFZhZlW9vhIRM5asIJa0OzUKNUC6vMpJErEM+rvuRoEcuk39qerTr5wYhqrXmH626vQnCOT4jWKn0E6k7L05ToCGsmB38q++yFmreku0/IQGpbKCn8HxZeXp9NK54bsAjpr9agqEJIPIvDVIGSxbJ7IxXAIw==",
+  "nonce": "kbNQlil8fmMjSL1e",
+  "ct": "/AQyffcO4ryFBIp66SwwMlnIR8wMoRlqOujvvSkVO75X2Ht2WT7PZ11VnahvWUvwEfaeK0s=",
+  "tag": "18N5yV9W0rMkjw1KxlixKA==",
+  "sha256_plain": "7ce46dc6b23fc1ab3de12f784783d31be40a1a0daab51a696f15fb6534273b3d"
+}

@@ -1,0 +1,1 @@
+TEE-protected secret: 防禦版測試明文 ABC 2026

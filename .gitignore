@@ -1,0 +1,40 @@
+# ── Flutter / Dart / Android 建置產物(可重建)──
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.cxx/
+**/captures/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/local.properties
+**/GeneratedPluginRegistrant.*
+*.apk
+*.aab
+*.dill
+*.so
+*.jar
+
+# ── Demo / 攻擊暫存產物(含 demo 產生的私鑰、攔截檔)──
+out/
+**/recovered.bin
+**/intercepted*.enc
+
+# ── 機密(依 security 規則,一律不入庫)──
+**/settings.json
+**/.env
+**/.env.*
+*.pem
+*.key
+*credentials*
+*stolen*
+
+# ── Python 暫存 ──
+**/__pycache__/
+*.pyc
+.venv/
+
+# ── OS / IDE ──
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
